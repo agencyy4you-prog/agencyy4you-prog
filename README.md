@@ -33,7 +33,7 @@ We build Roblox and Unity games, Web3 games and iGaming platforms, and add Unrea
 - Result: launched, with the smart contract deployed on Polygon
 - Stack: React, Node.js, WebSocket, Firebase, Solidity
 
-> "INCREDIBLE work and EXCEPTIONAL team!!!"
+> "INCREDIBLE work and EXCEPTIONAL team!!!"<br>
 > dalvinorlinz, CashPong client, 5-star Fiverr review (translated from French)
 
 [Read the CashPong case study](https://agencyy4you.com/portfolio/cashpong-case-study/)
@@ -46,7 +46,7 @@ We build Roblox and Unity games, Web3 games and iGaming platforms, and add Unrea
 - Result: the client came back after launch for a second update, with animated onboarding, Robux pricing and music
 - Stack: Roblox Studio, Luau, DataStore
 
-> "I have worked several times with your team and I am more than satisfied"
+> "I have worked several times with your team and I am more than satisfied"<br>
 > mackfly4365, lantern festival client, 5-star Fiverr review
 
 [Read the lantern festival case study](https://agencyy4you.com/portfolio/roblox-lantern-festival-case-study/)
@@ -57,6 +57,13 @@ We build Roblox and Unity games, Web3 games and iGaming platforms, and add Unrea
 - [Lucky Blocks](https://www.roblox.com/share?code=51b2b1efe4944c4db3308498f5764d5b&type=ExperienceDetails): visual and gameplay upgrade, playable on Roblox
 - [Shartbandee](https://agencyy4you.com/portfolio/shartbandee-case-study/): casino and sportsbook platform with 418 games on one account system. Licensing stays with the operator
 - [Zombie survival, racing, 8-ball pool and more](https://agencyy4you.com/portfolio/) in the full portfolio
+
+## Code you can read
+
+Client code stays private, so these are samples written for this page, with tests:
+
+- [roblox-player-data](https://github.com/agencyy4you-prog/roblox-player-data): player saves in Luau that stop two servers overwriting each other
+- [websocket-match-rooms](https://github.com/agencyy4you-prog/websocket-match-rooms): a Node.js match server with reconnects and fair forfeits
 
 ## What we build
 
