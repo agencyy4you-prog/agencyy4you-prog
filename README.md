@@ -1,84 +1,82 @@
-<div align="center">
-
-<a href="https://agencyy4you.com"><img src="https://agencyy4you.com/assets/logo-v2.png" alt="Agencyy4you" width="160"></a>
+<a href="https://agencyy4you.com"><img src="banner.png" alt="Agencyy4you banner with the 4U logo and the line: we build games players come back to" width="100%"></a>
 
 # Agencyy4you
 
-### We build games players come back to
+We build Roblox and Unity games, Web3 games and iGaming platforms, and add Unreal Engine 5 C++ features to existing projects.
 
-**Game development studio · Roblox · Unity · Unreal · Multiplayer & Web3**
+- Small updates and fixes from $500, new builds from $5,000
+- Fixed price for each milestone
+- You play each build and approve it before we start the next
+- NDA before you share details, contract before work starts
+- You own the project files and scripts at handover
 
-[![Website](https://img.shields.io/badge/Website-agencyy4you.com-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://agencyy4you.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-30%2B_projects-8250df?style=for-the-badge&logo=bookstack&logoColor=white)](https://agencyy4you.com/portfolio/)
-[![Fiverr](https://img.shields.io/badge/Fiverr-4.8★_·_100%2B_reviews-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/lrrwmgb)
-[![Email](https://img.shields.io/badge/Email-contact%40agencyy4you.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@agencyy4you.com)
+<a href="https://calendly.com/agencyy4you/new-meeting"><img src="https://img.shields.io/badge/Book_a_call-d42c44?style=for-the-badge" alt="Book a call"></a>
+<a href="https://agencyy4you.com/portfolio/"><img src="https://img.shields.io/badge/See_our_portfolio-06070f?style=for-the-badge" alt="See our portfolio"></a>
+<a href="https://www.fiverr.com/s/lrrwmgb"><img src="https://img.shields.io/badge/Fiverr-4.8_from_100%2B_reviews-0b7a45?style=for-the-badge&labelColor=06070f" alt="Rated 4.8 from 100+ reviews on Fiverr"></a>
 
-</div>
+## Selected work
 
----
+### Robokid: an educational action game for iOS and Android
 
-## 👋 About us
+<a href="https://agencyy4you.com/portfolio/robokid-case-study/"><img src="https://agencyy4you.com/portfolio/media/robokid.webp" alt="Robokid on a phone screen: a dungeon fight with a joystick on the left and A, B and Dash buttons on the right" width="100%"></a>
 
-Agencyy4you is a game development studio building multiplayer Roblox experiences, Unity and Unreal games, and Web3 and iGaming platforms for studios, brands and creators in the US, UK and Australia.
+- Built: touch combat with a joystick, and level objectives with quizzes, so players learn as they progress
+- Result: delivered, and optimised for both platforms
+- Stack: Unity, C#
 
-Every project is **built in milestones you can play and approve** — brief → scoped, priced milestones → build & test → launch & support.
+[Read the Robokid case study](https://agencyy4you.com/portfolio/robokid-case-study/)
 
-## 🎮 What we build
+### CashPong: real-time multiplayer on Polygon
 
-| | |
-|---|---|
-| **Roblox games** | New experiences and live-game updates · monetisation & progression (gamepasses, battle passes, rebirths) · DataStore, leaderboards, pets, bases |
-| **Unity & Unreal** | PC and mobile (iOS/Android) games · prototypes & vertical slices · combat, AI and progression systems · Unreal Engine 5 C++ |
-| **Multiplayer & Web3** | Node.js/WebSocket backends · Solidity smart contracts · ERC-721/1155 NFTs · wallet integration · Docker deployment |
-| **iGaming** | Casino & sportsbook platforms · aggregator integration · slot, table and instant-win games · admin dashboards |
+- Problem: MetaMask transactions were failing, so we fixed the wallet flow before adding any feature
+- Built: rooms, real-time scoring, automated payouts, and a forfeit mode that ends a match fairly when a player disconnects
+- Result: launched, with the smart contract deployed on Polygon
+- Stack: React, Node.js, WebSocket, Firebase, Solidity
 
-## 🏆 Selected work
+> "INCREDIBLE work and EXCEPTIONAL team!!!"
+> dalvinorlinz, CashPong client, 5-star Fiverr review (translated from French)
 
-| Project | Platform | Highlights |
-|---|---|---|
-| **Zombie survival with PvP & battle pass** | Roblox · Luau | Wave-based rounds, battle pass, economy, post-launch support |
-| **Lucky Blocks — visual & gameplay upgrade** | Roblox · Luau | [Play on Roblox](https://www.roblox.com/share?code=51b2b1efe4944c4db3308498f5764d5b&type=ExperienceDetails) |
-| **Lantern festival social experience** | Roblox · DataStore | Two-player boat experience · [case study](https://agencyy4you.com/portfolio/roblox-lantern-festival-case-study/) |
-| **Multiplayer racing (office chairs & off-road)** | Roblox · Luau | Downhill racing, garage and pet systems |
-| **Robokid** | Unity · iOS & Android | Educational action game with quizzes |
-| **Multiplayer 8-ball pool** | Unity · C# · Web3 | Tournaments and wallets |
-| **Dance battle rhythm game** | Unity · Android | Rhythm gameplay for Android 10+ |
-| **CashPong** | Node.js · WebSocket · Polygon | Real-time multiplayer wager game · [cashpong.io](https://www.cashpong.io) |
-| **Real-time race betting** | Node.js · PostgreSQL · Redis · Docker | Live odds, Privy auth |
+[Read the CashPong case study](https://agencyy4you.com/portfolio/cashpong-case-study/)
 
-➡️ **[See the full portfolio](https://agencyy4you.com/portfolio/)**
+### Lantern festival: a social experience on Roblox
 
-## 🛠️ Tech stack
+<a href="https://agencyy4you.com/portfolio/roblox-lantern-festival-case-study/"><img src="https://agencyy4you.com/portfolio/media/lantern.webp" alt="Split screen of two Roblox players releasing a glowing lantern together from a boat" width="100%"></a>
 
-![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-00A2FF?style=flat-square&logo=roblox&logoColor=white)
-![Luau](https://img.shields.io/badge/Luau-2C2D72?style=flat-square&logo=lua&logoColor=white)
-![Rojo](https://img.shields.io/badge/Rojo-E13835?style=flat-square)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![Polygon](https://img.shields.io/badge/Polygon-7B3FE4?style=flat-square&logo=polygon&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
+- Built: a lake map with two-player boats, a synchronised lantern release, a shop, gamepasses and data saving
+- Result: the client came back after launch for a second update, with animated onboarding, Robux pricing and music
+- Stack: Roblox Studio, Luau, DataStore
 
-## 💬 What clients say
+> "I have worked several times with your team and I am more than satisfied"
+> mackfly4365, lantern festival client, 5-star Fiverr review
 
-> "Great communication and very solid technical work." — *Champik, Netherlands (Roblox)*
->
-> "Amazing work team." — *Jaybusiness, US, repeat client (Unity 3D)*
+[Read the lantern festival case study](https://agencyy4you.com/portfolio/roblox-lantern-festival-case-study/)
 
-## 📫 Work with us
+### More projects
 
-Have a game idea, a live game that needs updates, or a platform to build?
+- [PepuStars](https://agencyy4you.com/portfolio/pepustars-nft-game-case-study/): 10,000 generated NFTs with rarity tiers, minting and royalty contracts, and card battles
+- [Lucky Blocks](https://www.roblox.com/share?code=51b2b1efe4944c4db3308498f5764d5b&type=ExperienceDetails): visual and gameplay upgrade, playable on Roblox
+- [Shartbandee](https://agencyy4you.com/portfolio/shartbandee-case-study/): casino and sportsbook platform with 418 games on one account system. Licensing stays with the operator
+- [Zombie survival, racing, 8-ball pool and more](https://agencyy4you.com/portfolio/) in the full portfolio
 
-- 🌐 **Website:** [agencyy4you.com](https://agencyy4you.com)
-- ✉️ **Email:** [contact@agencyy4you.com](mailto:contact@agencyy4you.com)
-- 🟢 **Fiverr:** [Hire us on Fiverr](https://www.fiverr.com/s/lrrwmgb)
-- 💬 **Discord:** [Join our server](https://discord.gg/hBDpKRzh)
-- 📸 **Instagram:** [@agecyy4_you_games](https://www.instagram.com/agecyy4_you_games)
+## What we build
+
+- [Roblox](https://agencyy4you.com/roblox-game-development/): new experiences, live-game updates, monetisation and progression, in Luau
+- [Unity](https://agencyy4you.com/unity-game-development/): PC and mobile games, prototypes and vertical slices, in C#
+- [Unreal Engine 5](https://agencyy4you.com/unity-game-development/): C++ features and tasks inside your existing repository and process
+- [Web3 and multiplayer](https://agencyy4you.com/web3-game-development/): Solidity contracts and Node.js/WebSocket backends, with Redis and PostgreSQL where needed
+- [iGaming](https://agencyy4you.com/igaming-platform-development/): casino and sportsbook platforms, game integration and admin dashboards
+
+We also work white-label for agencies, under your brand.
+
+## How a project runs
+
+1. Greybox: the core loop, playable
+2. Systems: the features that make up the game
+3. Art pass: the final look
+4. Launch build: ready to release
+
+## Start a project
+
+Send your brief to [contact@agencyy4you.com](mailto:contact@agencyy4you.com) or [book a call](https://calendly.com/agencyy4you/new-meeting). We reply with questions, a milestone plan and a quote.
+
+[Website](https://agencyy4you.com) · [YouTube](https://www.youtube.com/@Agencyy4you) · [Instagram](https://www.instagram.com/agencyy4you.games/) · [Fiverr](https://www.fiverr.com/s/lrrwmgb)
