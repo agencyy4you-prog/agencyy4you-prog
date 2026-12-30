@@ -16,6 +16,17 @@ We build Roblox and Unity games, Web3 games and iGaming platforms, and add Unrea
 
 ## Selected work
 
+### Fright Fair: our own co-op survival game on Roblox
+
+<a href="https://www.roblox.com/games/104787773955982/Fright-Fair-Clown-Zombie-Survival"><img src="https://agencyy4you.com/portfolio/media/fright-fair.jpg" alt="Fright Fair: the giant Ringmaster and a crowd of zombie clowns at a neon funfair, with the words Survive the Ringmaster" width="100%"></a>
+
+- Built: eight waves of zombie clowns for up to six players, a giant boss, weapons and upgrades, daily quests, season rewards, optional paid items and saved progress
+- Our twist: knocked-down players turn half-zombie and can fight their way back, so nobody just sits and waits
+- Result: live on Roblox since December 2026, free to play, ages 16+
+- Stack: Roblox Studio, Luau, DataStore
+
+[Play Fright Fair free on Roblox](https://www.roblox.com/games/104787773955982/Fright-Fair-Clown-Zombie-Survival) · [See the project page](https://agencyy4you.com/portfolio/fright-fair-roblox-game/)
+
 ### Robokid: an educational action game for iOS and Android
 
 <a href="https://agencyy4you.com/portfolio/robokid-case-study/"><img src="https://agencyy4you.com/portfolio/media/robokid.webp" alt="Robokid on a phone screen: a dungeon fight with a joystick on the left and A, B and Dash buttons on the right" width="100%"></a>
